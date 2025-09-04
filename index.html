@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Fotográfico Profissional</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Portfólio de Alef José</h1>
+    <nav>
+      <ul>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#albuns">Álbuns</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><button id="modo-dono-btn">Modo Dono</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="galeria">
+      <h2>Galeria</h2>
+      <div class="grid-fotos" id="grid-fotos">
+        <!-- Fotos carregadas dinamicamente -->
+      </div>
+    </section>
+
+    <section id="albuns">
+      <h2>Álbuns</h2>
+      <div class="albuns" id="albuns-container">
+        <!-- Álbuns carregados dinamicamente -->
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Email: alef@email.com</p>
+      <p>Instagram: @alef.fotografia</p>
+    </section>
+  </main>
+
+  <!-- Modal Modo Dono -->
+  <div id="modal-dono" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2>Login Dono</h2>
+      <input type="password" id="senha-dono" placeholder="Senha">
+      <button id="entrar-dono">Entrar</button>
+      <div id="painel-dono" class="painel-dono hidden">
+        <h3>Painel Dono</h3>
+        <button id="upload-foto-btn">Adicionar Foto</button>
+        <button id="criar-album-btn">Criar Álbum</button>
+        <label>Cor de fundo: <input type="color" id="cor-fundo"></label>
+        <label>Cor do texto: <input type="color" id="cor-texto"></label>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
